@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include "gnuplot_compat.h"
 int main(void)
 {
     FILE *gp;

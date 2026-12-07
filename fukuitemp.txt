@@ -1,0 +1,18 @@
+# The highest and lowest temperatures
+# at Fukui in 2024
+# 1: month
+# 2: The highest temperature
+# 3: The lowest temperature
+#month #high #low
+1 13.9 2.4
+2 19.6 3.3
+3 19.2 4.2
+4 27.9 14.4
+5 30.8 15.7
+6 34.1 22.8
+7 36.9 26.2
+8 38.1 27.4
+9 36.3 26.8
+10 30.3 18.5
+11 25.3 9.9
+12 17.2 4.7
